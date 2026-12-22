@@ -1,6 +1,6 @@
 # Mingfu Chen
 
-M.S. Electrical Engineering, Columbia University (Machine Learning & Data Science). I work on natural language processing, reliable LLM systems, biomedical AI, and model evaluation, with a background in signal processing and deep learning.
+M.S. Electrical Engineering, Columbia University (Machine Learning Track). I work on natural language processing, reliable LLM systems, biomedical AI, and model evaluation, with a background in signal processing and deep learning.
 
 ## Selected projects
 
