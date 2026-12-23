@@ -15,6 +15,8 @@ M.S. Electrical Engineering, Columbia University (Machine Learning Track). I wor
 
 Research Assistant, Syracuse University — Biomedical AI research applying U-Net and PyTorch to ultrasound imaging for rheumatoid arthritis detection.
 
+Research Project — NYC Congestion Pricing (Fall 2025). Built Python workflows for X post collection, TikTok transcript cleaning, and VADER-based sentiment analysis of public responses to congestion pricing.
+
 ## Technical interests
 
 Python · PyTorch · Transformers · NLP · LLM evaluation · Retrieval-augmented generation · Signal processing
